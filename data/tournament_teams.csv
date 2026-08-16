@@ -1,0 +1,538 @@
+year,team_name_recorded,fifa_code,country_name,continent,confederation,tournament_id
+1930,Argentina,ARG,Argentina,South America,CONMEBOL,WC-1930
+1930,Belgium,BEL,Belgium,Europe,UEFA,WC-1930
+1930,Bolivia,BOL,Bolivia,South America,CONMEBOL,WC-1930
+1930,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1930
+1930,Chile,CHL,Chile,South America,CONMEBOL,WC-1930
+1930,France,FRA,France,Europe,UEFA,WC-1930
+1930,Mexico,MEX,Mexico,North America,CONCACAF,WC-1930
+1930,Paraguay,PRY,Paraguay,South America,CONMEBOL,WC-1930
+1930,Peru,PER,Peru,South America,CONMEBOL,WC-1930
+1930,Romania,ROU,Romania,Europe,UEFA,WC-1930
+1930,United States,USA,United States,North America,CONCACAF,WC-1930
+1930,Uruguay,URY,Uruguay,South America,CONMEBOL,WC-1930
+1930,Yugoslavia,YUG,Yugoslavia,Europe,UEFA,WC-1930
+1934,Argentina,ARG,Argentina,South America,CONMEBOL,WC-1934
+1934,Austria,AUT,Austria,Europe,UEFA,WC-1934
+1934,Belgium,BEL,Belgium,Europe,UEFA,WC-1934
+1934,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1934
+1934,Czechoslovakia,CSK,Czechia,Europe,UEFA,WC-1934
+1934,Egypt,EGY,Egypt,Africa,CAF,WC-1934
+1934,France,FRA,France,Europe,UEFA,WC-1934
+1934,Germany,DEU,Germany,Europe,UEFA,WC-1934
+1934,Hungary,HUN,Hungary,Europe,UEFA,WC-1934
+1934,Italy,ITA,Italy,Europe,UEFA,WC-1934
+1934,Netherlands,NLD,Netherlands,Europe,UEFA,WC-1934
+1934,Romania,ROU,Romania,Europe,UEFA,WC-1934
+1934,Spain,ESP,Spain,Europe,UEFA,WC-1934
+1934,Sweden,SWE,Sweden,Europe,UEFA,WC-1934
+1934,Switzerland,CHE,Switzerland,Europe,UEFA,WC-1934
+1934,United States,USA,United States,North America,CONCACAF,WC-1934
+1938,Belgium,BEL,Belgium,Europe,UEFA,WC-1938
+1938,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1938
+1938,Cuba,CUB,Cuba,Caribbean,CONCACAF,WC-1938
+1938,Czechoslovakia,CSK,Czechia,Europe,UEFA,WC-1938
+1938,Dutch East Indies,IDN,Dutch East Indies,South East Asia,AFC,WC-1938
+1938,France,FRA,France,Europe,UEFA,WC-1938
+1938,Germany,DEU,Germany,Europe,UEFA,WC-1938
+1938,Hungary,HUN,Hungary,Europe,UEFA,WC-1938
+1938,Italy,ITA,Italy,Europe,UEFA,WC-1938
+1938,Netherlands,NLD,Netherlands,Europe,UEFA,WC-1938
+1938,Norway,NOR,Norway,Europe,UEFA,WC-1938
+1938,Poland,POL,Poland,Europe,UEFA,WC-1938
+1938,Romania,ROU,Romania,Europe,UEFA,WC-1938
+1938,Sweden,SWE,Sweden,Europe,UEFA,WC-1938
+1938,Switzerland,CHE,Switzerland,Europe,UEFA,WC-1938
+1950,Bolivia,BOL,Bolivia,South America,CONMEBOL,WC-1950
+1950,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1950
+1950,Chile,CHL,Chile,South America,CONMEBOL,WC-1950
+1950,England,ENG,England,Europe,UEFA,WC-1950
+1950,Italy,ITA,Italy,Europe,UEFA,WC-1950
+1950,Mexico,MEX,Mexico,North America,CONCACAF,WC-1950
+1950,Paraguay,PRY,Paraguay,South America,CONMEBOL,WC-1950
+1950,Spain,ESP,Spain,Europe,UEFA,WC-1950
+1950,Sweden,SWE,Sweden,Europe,UEFA,WC-1950
+1950,Switzerland,CHE,Switzerland,Europe,UEFA,WC-1950
+1950,United States,USA,United States,North America,CONCACAF,WC-1950
+1950,Uruguay,URY,Uruguay,South America,CONMEBOL,WC-1950
+1950,Yugoslavia,YUG,Yugoslavia,Europe,UEFA,WC-1950
+1954,Austria,AUT,Austria,Europe,UEFA,WC-1954
+1954,Belgium,BEL,Belgium,Europe,UEFA,WC-1954
+1954,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1954
+1954,Czechoslovakia,CSK,Czechia,Europe,UEFA,WC-1954
+1954,England,ENG,England,Europe,UEFA,WC-1954
+1954,France,FRA,France,Europe,UEFA,WC-1954
+1954,West Germany,DEU,Germany,Europe,UEFA,WC-1954
+1954,Hungary,HUN,Hungary,Europe,UEFA,WC-1954
+1954,Italy,ITA,Italy,Europe,UEFA,WC-1954
+1954,Mexico,MEX,Mexico,North America,CONCACAF,WC-1954
+1954,Scotland,SCO,Scotland,Europe,UEFA,WC-1954
+1954,South Korea,KOR,South Korea,East Asia,AFC,WC-1954
+1954,Switzerland,CHE,Switzerland,Europe,UEFA,WC-1954
+1954,Turkey,TUR,Türkiye,"Europe, Asia",UEFA,WC-1954
+1954,Uruguay,URY,Uruguay,South America,CONMEBOL,WC-1954
+1954,Yugoslavia,YUG,Yugoslavia,Europe,UEFA,WC-1954
+1958,Argentina,ARG,Argentina,South America,CONMEBOL,WC-1958
+1958,Austria,AUT,Austria,Europe,UEFA,WC-1958
+1958,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1958
+1958,Czechoslovakia,CSK,Czechia,Europe,UEFA,WC-1958
+1958,England,ENG,England,Europe,UEFA,WC-1958
+1958,France,FRA,France,Europe,UEFA,WC-1958
+1958,West Germany,DEU,Germany,Europe,UEFA,WC-1958
+1958,Hungary,HUN,Hungary,Europe,UEFA,WC-1958
+1958,Mexico,MEX,Mexico,North America,CONCACAF,WC-1958
+1958,Northern Ireland,NIR,Northern Ireland,Europe,UEFA,WC-1958
+1958,Paraguay,PRY,Paraguay,South America,CONMEBOL,WC-1958
+1958,Scotland,SCO,Scotland,Europe,UEFA,WC-1958
+1958,Soviet Union,SUN,Soviet Union,"Europe, Asia",UEFA,WC-1958
+1958,Sweden,SWE,Sweden,Europe,UEFA,WC-1958
+1958,Wales,WAL,Wales,Europe,UEFA,WC-1958
+1958,Yugoslavia,YUG,Yugoslavia,Europe,UEFA,WC-1958
+1962,Argentina,ARG,Argentina,South America,CONMEBOL,WC-1962
+1962,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1962
+1962,Bulgaria,BGR,Bulgaria,Europe,UEFA,WC-1962
+1962,Chile,CHL,Chile,South America,CONMEBOL,WC-1962
+1962,Colombia,COL,Colombia,South America,CONMEBOL,WC-1962
+1962,Czechoslovakia,CSK,Czechia,Europe,UEFA,WC-1962
+1962,England,ENG,England,Europe,UEFA,WC-1962
+1962,West Germany,DEU,Germany,Europe,UEFA,WC-1962
+1962,Hungary,HUN,Hungary,Europe,UEFA,WC-1962
+1962,Italy,ITA,Italy,Europe,UEFA,WC-1962
+1962,Mexico,MEX,Mexico,North America,CONCACAF,WC-1962
+1962,Soviet Union,SUN,Soviet Union,"Europe, Asia",UEFA,WC-1962
+1962,Spain,ESP,Spain,Europe,UEFA,WC-1962
+1962,Switzerland,CHE,Switzerland,Europe,UEFA,WC-1962
+1962,Uruguay,URY,Uruguay,South America,CONMEBOL,WC-1962
+1962,Yugoslavia,YUG,Yugoslavia,Europe,UEFA,WC-1962
+1966,Argentina,ARG,Argentina,South America,CONMEBOL,WC-1966
+1966,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1966
+1966,Bulgaria,BGR,Bulgaria,Europe,UEFA,WC-1966
+1966,Chile,CHL,Chile,South America,CONMEBOL,WC-1966
+1966,England,ENG,England,Europe,UEFA,WC-1966
+1966,France,FRA,France,Europe,UEFA,WC-1966
+1966,West Germany,DEU,Germany,Europe,UEFA,WC-1966
+1966,Hungary,HUN,Hungary,Europe,UEFA,WC-1966
+1966,Italy,ITA,Italy,Europe,UEFA,WC-1966
+1966,Mexico,MEX,Mexico,North America,CONCACAF,WC-1966
+1966,North Korea,PRK,North Korea,East Asia,AFC,WC-1966
+1966,Portugal,PRT,Portugal,Europe,UEFA,WC-1966
+1966,Soviet Union,SUN,Soviet Union,"Europe, Asia",UEFA,WC-1966
+1966,Spain,ESP,Spain,Europe,UEFA,WC-1966
+1966,Switzerland,CHE,Switzerland,Europe,UEFA,WC-1966
+1966,Uruguay,URY,Uruguay,South America,CONMEBOL,WC-1966
+1970,Belgium,BEL,Belgium,Europe,UEFA,WC-1970
+1970,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1970
+1970,Bulgaria,BGR,Bulgaria,Europe,UEFA,WC-1970
+1970,Czechoslovakia,CSK,Czechia,Europe,UEFA,WC-1970
+1970,El Salvador,SLV,El Salvador,Central America,CONCACAF,WC-1970
+1970,England,ENG,England,Europe,UEFA,WC-1970
+1970,West Germany,DEU,Germany,Europe,UEFA,WC-1970
+1970,Israel,ISR,Israel,Middle East,UEFA,WC-1970
+1970,Italy,ITA,Italy,Europe,UEFA,WC-1970
+1970,Mexico,MEX,Mexico,North America,CONCACAF,WC-1970
+1970,Morocco,MAR,Morocco,Africa,CAF,WC-1970
+1970,Peru,PER,Peru,South America,CONMEBOL,WC-1970
+1970,Romania,ROU,Romania,Europe,UEFA,WC-1970
+1970,Soviet Union,SUN,Soviet Union,"Europe, Asia",UEFA,WC-1970
+1970,Sweden,SWE,Sweden,Europe,UEFA,WC-1970
+1970,Uruguay,URY,Uruguay,South America,CONMEBOL,WC-1970
+1974,Argentina,ARG,Argentina,South America,CONMEBOL,WC-1974
+1974,Australia,AUS,Australia,Oceania,AFC,WC-1974
+1974,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1974
+1974,Bulgaria,BGR,Bulgaria,Europe,UEFA,WC-1974
+1974,Chile,CHL,Chile,South America,CONMEBOL,WC-1974
+1974,Zaire,COD,DR Congo,Africa,CAF,WC-1974
+1974,East Germany,DDR,East Germany,Europe,UEFA,WC-1974
+1974,West Germany,DEU,Germany,Europe,UEFA,WC-1974
+1974,Haiti,HTI,Haiti,Caribbean,CONCACAF,WC-1974
+1974,Italy,ITA,Italy,Europe,UEFA,WC-1974
+1974,Netherlands,NLD,Netherlands,Europe,UEFA,WC-1974
+1974,Poland,POL,Poland,Europe,UEFA,WC-1974
+1974,Scotland,SCO,Scotland,Europe,UEFA,WC-1974
+1974,Sweden,SWE,Sweden,Europe,UEFA,WC-1974
+1974,Uruguay,URY,Uruguay,South America,CONMEBOL,WC-1974
+1974,Yugoslavia,YUG,Yugoslavia,Europe,UEFA,WC-1974
+1978,Argentina,ARG,Argentina,South America,CONMEBOL,WC-1978
+1978,Austria,AUT,Austria,Europe,UEFA,WC-1978
+1978,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1978
+1978,France,FRA,France,Europe,UEFA,WC-1978
+1978,West Germany,DEU,Germany,Europe,UEFA,WC-1978
+1978,Hungary,HUN,Hungary,Europe,UEFA,WC-1978
+1978,Iran,IRN,Iran,Middle East,AFC,WC-1978
+1978,Italy,ITA,Italy,Europe,UEFA,WC-1978
+1978,Mexico,MEX,Mexico,North America,CONCACAF,WC-1978
+1978,Netherlands,NLD,Netherlands,Europe,UEFA,WC-1978
+1978,Peru,PER,Peru,South America,CONMEBOL,WC-1978
+1978,Poland,POL,Poland,Europe,UEFA,WC-1978
+1978,Scotland,SCO,Scotland,Europe,UEFA,WC-1978
+1978,Spain,ESP,Spain,Europe,UEFA,WC-1978
+1978,Sweden,SWE,Sweden,Europe,UEFA,WC-1978
+1978,Tunisia,TUN,Tunisia,Africa,CAF,WC-1978
+1982,Algeria,DZA,Algeria,Africa,CAF,WC-1982
+1982,Argentina,ARG,Argentina,South America,CONMEBOL,WC-1982
+1982,Austria,AUT,Austria,Europe,UEFA,WC-1982
+1982,Belgium,BEL,Belgium,Europe,UEFA,WC-1982
+1982,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1982
+1982,Cameroon,CMR,Cameroon,Africa,CAF,WC-1982
+1982,Chile,CHL,Chile,South America,CONMEBOL,WC-1982
+1982,Czechoslovakia,CSK,Czechia,Europe,UEFA,WC-1982
+1982,El Salvador,SLV,El Salvador,Central America,CONCACAF,WC-1982
+1982,England,ENG,England,Europe,UEFA,WC-1982
+1982,France,FRA,France,Europe,UEFA,WC-1982
+1982,West Germany,DEU,Germany,Europe,UEFA,WC-1982
+1982,Honduras,HND,Honduras,Central America,CONCACAF,WC-1982
+1982,Hungary,HUN,Hungary,Europe,UEFA,WC-1982
+1982,Italy,ITA,Italy,Europe,UEFA,WC-1982
+1982,Kuwait,KWT,Kuwait,Middle East,AFC,WC-1982
+1982,New Zealand,NZL,New Zealand,Oceania,OFC,WC-1982
+1982,Northern Ireland,NIR,Northern Ireland,Europe,UEFA,WC-1982
+1982,Peru,PER,Peru,South America,CONMEBOL,WC-1982
+1982,Poland,POL,Poland,Europe,UEFA,WC-1982
+1982,Scotland,SCO,Scotland,Europe,UEFA,WC-1982
+1982,Soviet Union,SUN,Soviet Union,"Europe, Asia",UEFA,WC-1982
+1982,Spain,ESP,Spain,Europe,UEFA,WC-1982
+1982,Yugoslavia,YUG,Yugoslavia,Europe,UEFA,WC-1982
+1986,Algeria,DZA,Algeria,Africa,CAF,WC-1986
+1986,Argentina,ARG,Argentina,South America,CONMEBOL,WC-1986
+1986,Belgium,BEL,Belgium,Europe,UEFA,WC-1986
+1986,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1986
+1986,Bulgaria,BGR,Bulgaria,Europe,UEFA,WC-1986
+1986,Canada,CAN,Canada,North America,CONCACAF,WC-1986
+1986,Denmark,DNK,Denmark,Europe,UEFA,WC-1986
+1986,England,ENG,England,Europe,UEFA,WC-1986
+1986,France,FRA,France,Europe,UEFA,WC-1986
+1986,West Germany,DEU,Germany,Europe,UEFA,WC-1986
+1986,Hungary,HUN,Hungary,Europe,UEFA,WC-1986
+1986,Iraq,IRQ,Iraq,Middle East,AFC,WC-1986
+1986,Italy,ITA,Italy,Europe,UEFA,WC-1986
+1986,Mexico,MEX,Mexico,North America,CONCACAF,WC-1986
+1986,Morocco,MAR,Morocco,Africa,CAF,WC-1986
+1986,Northern Ireland,NIR,Northern Ireland,Europe,UEFA,WC-1986
+1986,Paraguay,PRY,Paraguay,South America,CONMEBOL,WC-1986
+1986,Poland,POL,Poland,Europe,UEFA,WC-1986
+1986,Portugal,PRT,Portugal,Europe,UEFA,WC-1986
+1986,Scotland,SCO,Scotland,Europe,UEFA,WC-1986
+1986,South Korea,KOR,South Korea,East Asia,AFC,WC-1986
+1986,Soviet Union,SUN,Soviet Union,"Europe, Asia",UEFA,WC-1986
+1986,Spain,ESP,Spain,Europe,UEFA,WC-1986
+1986,Uruguay,URY,Uruguay,South America,CONMEBOL,WC-1986
+1990,Argentina,ARG,Argentina,South America,CONMEBOL,WC-1990
+1990,Austria,AUT,Austria,Europe,UEFA,WC-1990
+1990,Belgium,BEL,Belgium,Europe,UEFA,WC-1990
+1990,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1990
+1990,Cameroon,CMR,Cameroon,Africa,CAF,WC-1990
+1990,Colombia,COL,Colombia,South America,CONMEBOL,WC-1990
+1990,Costa Rica,CRI,Costa Rica,Central America,CONCACAF,WC-1990
+1990,Czechoslovakia,CSK,Czechia,Europe,UEFA,WC-1990
+1990,Egypt,EGY,Egypt,Africa,CAF,WC-1990
+1990,England,ENG,England,Europe,UEFA,WC-1990
+1990,West Germany,DEU,Germany,Europe,UEFA,WC-1990
+1990,Italy,ITA,Italy,Europe,UEFA,WC-1990
+1990,Netherlands,NLD,Netherlands,Europe,UEFA,WC-1990
+1990,Republic of Ireland,IRL,Republic of Ireland,Europe,UEFA,WC-1990
+1990,Romania,ROU,Romania,Europe,UEFA,WC-1990
+1990,Scotland,SCO,Scotland,Europe,UEFA,WC-1990
+1990,South Korea,KOR,South Korea,East Asia,AFC,WC-1990
+1990,Soviet Union,SUN,Soviet Union,"Europe, Asia",UEFA,WC-1990
+1990,Spain,ESP,Spain,Europe,UEFA,WC-1990
+1990,Sweden,SWE,Sweden,Europe,UEFA,WC-1990
+1990,United Arab Emirates,ARE,United Arab Emirates,Middle East,AFC,WC-1990
+1990,United States,USA,United States,North America,CONCACAF,WC-1990
+1990,Uruguay,URY,Uruguay,South America,CONMEBOL,WC-1990
+1990,Yugoslavia,YUG,Yugoslavia,Europe,UEFA,WC-1990
+1994,Argentina,ARG,Argentina,South America,CONMEBOL,WC-1994
+1994,Belgium,BEL,Belgium,Europe,UEFA,WC-1994
+1994,Bolivia,BOL,Bolivia,South America,CONMEBOL,WC-1994
+1994,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1994
+1994,Bulgaria,BGR,Bulgaria,Europe,UEFA,WC-1994
+1994,Cameroon,CMR,Cameroon,Africa,CAF,WC-1994
+1994,Colombia,COL,Colombia,South America,CONMEBOL,WC-1994
+1994,Germany,DEU,Germany,Europe,UEFA,WC-1994
+1994,Greece,GRC,Greece,Europe,UEFA,WC-1994
+1994,Italy,ITA,Italy,Europe,UEFA,WC-1994
+1994,Mexico,MEX,Mexico,North America,CONCACAF,WC-1994
+1994,Morocco,MAR,Morocco,Africa,CAF,WC-1994
+1994,Netherlands,NLD,Netherlands,Europe,UEFA,WC-1994
+1994,Nigeria,NGA,Nigeria,Africa,CAF,WC-1994
+1994,Norway,NOR,Norway,Europe,UEFA,WC-1994
+1994,Republic of Ireland,IRL,Republic of Ireland,Europe,UEFA,WC-1994
+1994,Romania,ROU,Romania,Europe,UEFA,WC-1994
+1994,Russia,RUS,Russia,"Europe, Asia",UEFA,WC-1994
+1994,Saudi Arabia,SAU,Saudi Arabia,Middle East,AFC,WC-1994
+1994,South Korea,KOR,South Korea,East Asia,AFC,WC-1994
+1994,Spain,ESP,Spain,Europe,UEFA,WC-1994
+1994,Sweden,SWE,Sweden,Europe,UEFA,WC-1994
+1994,Switzerland,CHE,Switzerland,Europe,UEFA,WC-1994
+1994,United States,USA,United States,North America,CONCACAF,WC-1994
+1998,Argentina,ARG,Argentina,South America,CONMEBOL,WC-1998
+1998,Austria,AUT,Austria,Europe,UEFA,WC-1998
+1998,Belgium,BEL,Belgium,Europe,UEFA,WC-1998
+1998,Brazil,BRA,Brazil,South America,CONMEBOL,WC-1998
+1998,Bulgaria,BGR,Bulgaria,Europe,UEFA,WC-1998
+1998,Cameroon,CMR,Cameroon,Africa,CAF,WC-1998
+1998,Chile,CHL,Chile,South America,CONMEBOL,WC-1998
+1998,Colombia,COL,Colombia,South America,CONMEBOL,WC-1998
+1998,Croatia,HRV,Croatia,Europe,UEFA,WC-1998
+1998,Denmark,DNK,Denmark,Europe,UEFA,WC-1998
+1998,England,ENG,England,Europe,UEFA,WC-1998
+1998,France,FRA,France,Europe,UEFA,WC-1998
+1998,Germany,DEU,Germany,Europe,UEFA,WC-1998
+1998,Iran,IRN,Iran,Middle East,AFC,WC-1998
+1998,Italy,ITA,Italy,Europe,UEFA,WC-1998
+1998,Jamaica,JAM,Jamaica,Caribbean,CONCACAF,WC-1998
+1998,Japan,JPN,Japan,East Asia,AFC,WC-1998
+1998,Mexico,MEX,Mexico,North America,CONCACAF,WC-1998
+1998,Morocco,MAR,Morocco,Africa,CAF,WC-1998
+1998,Netherlands,NLD,Netherlands,Europe,UEFA,WC-1998
+1998,Nigeria,NGA,Nigeria,Africa,CAF,WC-1998
+1998,Norway,NOR,Norway,Europe,UEFA,WC-1998
+1998,Paraguay,PRY,Paraguay,South America,CONMEBOL,WC-1998
+1998,Romania,ROU,Romania,Europe,UEFA,WC-1998
+1998,Saudi Arabia,SAU,Saudi Arabia,Middle East,AFC,WC-1998
+1998,Scotland,SCO,Scotland,Europe,UEFA,WC-1998
+1998,South Africa,ZAF,South Africa,Africa,CAF,WC-1998
+1998,South Korea,KOR,South Korea,East Asia,AFC,WC-1998
+1998,Spain,ESP,Spain,Europe,UEFA,WC-1998
+1998,Tunisia,TUN,Tunisia,Africa,CAF,WC-1998
+1998,United States,USA,United States,North America,CONCACAF,WC-1998
+1998,Yugoslavia,YUG,Yugoslavia,Europe,UEFA,WC-1998
+2002,Argentina,ARG,Argentina,South America,CONMEBOL,WC-2002
+2002,Belgium,BEL,Belgium,Europe,UEFA,WC-2002
+2002,Brazil,BRA,Brazil,South America,CONMEBOL,WC-2002
+2002,Cameroon,CMR,Cameroon,Africa,CAF,WC-2002
+2002,China,CHN,China,East Asia,AFC,WC-2002
+2002,Costa Rica,CRI,Costa Rica,Central America,CONCACAF,WC-2002
+2002,Croatia,HRV,Croatia,Europe,UEFA,WC-2002
+2002,Denmark,DNK,Denmark,Europe,UEFA,WC-2002
+2002,Ecuador,ECU,Ecuador,South America,CONMEBOL,WC-2002
+2002,England,ENG,England,Europe,UEFA,WC-2002
+2002,France,FRA,France,Europe,UEFA,WC-2002
+2002,Germany,DEU,Germany,Europe,UEFA,WC-2002
+2002,Italy,ITA,Italy,Europe,UEFA,WC-2002
+2002,Japan,JPN,Japan,East Asia,AFC,WC-2002
+2002,Mexico,MEX,Mexico,North America,CONCACAF,WC-2002
+2002,Nigeria,NGA,Nigeria,Africa,CAF,WC-2002
+2002,Paraguay,PRY,Paraguay,South America,CONMEBOL,WC-2002
+2002,Poland,POL,Poland,Europe,UEFA,WC-2002
+2002,Portugal,PRT,Portugal,Europe,UEFA,WC-2002
+2002,Republic of Ireland,IRL,Republic of Ireland,Europe,UEFA,WC-2002
+2002,Russia,RUS,Russia,"Europe, Asia",UEFA,WC-2002
+2002,Saudi Arabia,SAU,Saudi Arabia,Middle East,AFC,WC-2002
+2002,Senegal,SEN,Senegal,Africa,CAF,WC-2002
+2002,Slovenia,SVN,Slovenia,Europe,UEFA,WC-2002
+2002,South Africa,ZAF,South Africa,Africa,CAF,WC-2002
+2002,South Korea,KOR,South Korea,East Asia,AFC,WC-2002
+2002,Spain,ESP,Spain,Europe,UEFA,WC-2002
+2002,Sweden,SWE,Sweden,Europe,UEFA,WC-2002
+2002,Tunisia,TUN,Tunisia,Africa,CAF,WC-2002
+2002,Turkey,TUR,Türkiye,"Europe, Asia",UEFA,WC-2002
+2002,United States,USA,United States,North America,CONCACAF,WC-2002
+2002,Uruguay,URY,Uruguay,South America,CONMEBOL,WC-2002
+2006,Angola,AGO,Angola,Africa,CAF,WC-2006
+2006,Argentina,ARG,Argentina,South America,CONMEBOL,WC-2006
+2006,Australia,AUS,Australia,Oceania,AFC,WC-2006
+2006,Brazil,BRA,Brazil,South America,CONMEBOL,WC-2006
+2006,Costa Rica,CRI,Costa Rica,Central America,CONCACAF,WC-2006
+2006,Croatia,HRV,Croatia,Europe,UEFA,WC-2006
+2006,Czech Republic,CZE,Czechia,Europe,UEFA,WC-2006
+2006,Ivory Coast,CIV,Côte d'Ivoire,Africa,CAF,WC-2006
+2006,Ecuador,ECU,Ecuador,South America,CONMEBOL,WC-2006
+2006,England,ENG,England,Europe,UEFA,WC-2006
+2006,France,FRA,France,Europe,UEFA,WC-2006
+2006,Germany,DEU,Germany,Europe,UEFA,WC-2006
+2006,Ghana,GHA,Ghana,Africa,CAF,WC-2006
+2006,Iran,IRN,Iran,Middle East,AFC,WC-2006
+2006,Italy,ITA,Italy,Europe,UEFA,WC-2006
+2006,Japan,JPN,Japan,East Asia,AFC,WC-2006
+2006,Mexico,MEX,Mexico,North America,CONCACAF,WC-2006
+2006,Netherlands,NLD,Netherlands,Europe,UEFA,WC-2006
+2006,Paraguay,PRY,Paraguay,South America,CONMEBOL,WC-2006
+2006,Poland,POL,Poland,Europe,UEFA,WC-2006
+2006,Portugal,PRT,Portugal,Europe,UEFA,WC-2006
+2006,Saudi Arabia,SAU,Saudi Arabia,Middle East,AFC,WC-2006
+2006,Serbia and Montenegro,SCG,Serbia and Montenegro,Europe,UEFA,WC-2006
+2006,South Korea,KOR,South Korea,East Asia,AFC,WC-2006
+2006,Spain,ESP,Spain,Europe,UEFA,WC-2006
+2006,Sweden,SWE,Sweden,Europe,UEFA,WC-2006
+2006,Switzerland,CHE,Switzerland,Europe,UEFA,WC-2006
+2006,Togo,TGO,Togo,Africa,CAF,WC-2006
+2006,Trinidad and Tobago,TTO,Trinidad and Tobago,Caribbean,CONCACAF,WC-2006
+2006,Tunisia,TUN,Tunisia,Africa,CAF,WC-2006
+2006,Ukraine,UKR,Ukraine,Europe,UEFA,WC-2006
+2006,United States,USA,United States,North America,CONCACAF,WC-2006
+2010,Algeria,DZA,Algeria,Africa,CAF,WC-2010
+2010,Argentina,ARG,Argentina,South America,CONMEBOL,WC-2010
+2010,Australia,AUS,Australia,Oceania,AFC,WC-2010
+2010,Brazil,BRA,Brazil,South America,CONMEBOL,WC-2010
+2010,Cameroon,CMR,Cameroon,Africa,CAF,WC-2010
+2010,Chile,CHL,Chile,South America,CONMEBOL,WC-2010
+2010,Ivory Coast,CIV,Côte d'Ivoire,Africa,CAF,WC-2010
+2010,Denmark,DNK,Denmark,Europe,UEFA,WC-2010
+2010,England,ENG,England,Europe,UEFA,WC-2010
+2010,France,FRA,France,Europe,UEFA,WC-2010
+2010,Germany,DEU,Germany,Europe,UEFA,WC-2010
+2010,Ghana,GHA,Ghana,Africa,CAF,WC-2010
+2010,Greece,GRC,Greece,Europe,UEFA,WC-2010
+2010,Honduras,HND,Honduras,Central America,CONCACAF,WC-2010
+2010,Italy,ITA,Italy,Europe,UEFA,WC-2010
+2010,Japan,JPN,Japan,East Asia,AFC,WC-2010
+2010,Mexico,MEX,Mexico,North America,CONCACAF,WC-2010
+2010,Netherlands,NLD,Netherlands,Europe,UEFA,WC-2010
+2010,New Zealand,NZL,New Zealand,Oceania,OFC,WC-2010
+2010,Nigeria,NGA,Nigeria,Africa,CAF,WC-2010
+2010,North Korea,PRK,North Korea,East Asia,AFC,WC-2010
+2010,Paraguay,PRY,Paraguay,South America,CONMEBOL,WC-2010
+2010,Portugal,PRT,Portugal,Europe,UEFA,WC-2010
+2010,Serbia,SRB,Serbia,Europe,UEFA,WC-2010
+2010,Slovakia,SVK,Slovakia,Europe,UEFA,WC-2010
+2010,Slovenia,SVN,Slovenia,Europe,UEFA,WC-2010
+2010,South Africa,ZAF,South Africa,Africa,CAF,WC-2010
+2010,South Korea,KOR,South Korea,East Asia,AFC,WC-2010
+2010,Spain,ESP,Spain,Europe,UEFA,WC-2010
+2010,Switzerland,CHE,Switzerland,Europe,UEFA,WC-2010
+2010,United States,USA,United States,North America,CONCACAF,WC-2010
+2010,Uruguay,URY,Uruguay,South America,CONMEBOL,WC-2010
+2014,Algeria,DZA,Algeria,Africa,CAF,WC-2014
+2014,Argentina,ARG,Argentina,South America,CONMEBOL,WC-2014
+2014,Australia,AUS,Australia,Oceania,AFC,WC-2014
+2014,Belgium,BEL,Belgium,Europe,UEFA,WC-2014
+2014,Bosnia and Herzegovina,BIH,Bosnia and Herzegovina,Europe,UEFA,WC-2014
+2014,Brazil,BRA,Brazil,South America,CONMEBOL,WC-2014
+2014,Cameroon,CMR,Cameroon,Africa,CAF,WC-2014
+2014,Chile,CHL,Chile,South America,CONMEBOL,WC-2014
+2014,Colombia,COL,Colombia,South America,CONMEBOL,WC-2014
+2014,Costa Rica,CRI,Costa Rica,Central America,CONCACAF,WC-2014
+2014,Croatia,HRV,Croatia,Europe,UEFA,WC-2014
+2014,Ivory Coast,CIV,Côte d'Ivoire,Africa,CAF,WC-2014
+2014,Ecuador,ECU,Ecuador,South America,CONMEBOL,WC-2014
+2014,England,ENG,England,Europe,UEFA,WC-2014
+2014,France,FRA,France,Europe,UEFA,WC-2014
+2014,Germany,DEU,Germany,Europe,UEFA,WC-2014
+2014,Ghana,GHA,Ghana,Africa,CAF,WC-2014
+2014,Greece,GRC,Greece,Europe,UEFA,WC-2014
+2014,Honduras,HND,Honduras,Central America,CONCACAF,WC-2014
+2014,Iran,IRN,Iran,Middle East,AFC,WC-2014
+2014,Italy,ITA,Italy,Europe,UEFA,WC-2014
+2014,Japan,JPN,Japan,East Asia,AFC,WC-2014
+2014,Mexico,MEX,Mexico,North America,CONCACAF,WC-2014
+2014,Netherlands,NLD,Netherlands,Europe,UEFA,WC-2014
+2014,Nigeria,NGA,Nigeria,Africa,CAF,WC-2014
+2014,Portugal,PRT,Portugal,Europe,UEFA,WC-2014
+2014,Russia,RUS,Russia,"Europe, Asia",UEFA,WC-2014
+2014,South Korea,KOR,South Korea,East Asia,AFC,WC-2014
+2014,Spain,ESP,Spain,Europe,UEFA,WC-2014
+2014,Switzerland,CHE,Switzerland,Europe,UEFA,WC-2014
+2014,United States,USA,United States,North America,CONCACAF,WC-2014
+2014,Uruguay,URY,Uruguay,South America,CONMEBOL,WC-2014
+2018,Argentina,ARG,Argentina,South America,CONMEBOL,WC-2018
+2018,Australia,AUS,Australia,Oceania,AFC,WC-2018
+2018,Belgium,BEL,Belgium,Europe,UEFA,WC-2018
+2018,Brazil,BRA,Brazil,South America,CONMEBOL,WC-2018
+2018,Colombia,COL,Colombia,South America,CONMEBOL,WC-2018
+2018,Costa Rica,CRI,Costa Rica,Central America,CONCACAF,WC-2018
+2018,Croatia,HRV,Croatia,Europe,UEFA,WC-2018
+2018,Denmark,DNK,Denmark,Europe,UEFA,WC-2018
+2018,Egypt,EGY,Egypt,Africa,CAF,WC-2018
+2018,England,ENG,England,Europe,UEFA,WC-2018
+2018,France,FRA,France,Europe,UEFA,WC-2018
+2018,Germany,DEU,Germany,Europe,UEFA,WC-2018
+2018,Iceland,ISL,Iceland,Europe,UEFA,WC-2018
+2018,Iran,IRN,Iran,Middle East,AFC,WC-2018
+2018,Japan,JPN,Japan,East Asia,AFC,WC-2018
+2018,Mexico,MEX,Mexico,North America,CONCACAF,WC-2018
+2018,Morocco,MAR,Morocco,Africa,CAF,WC-2018
+2018,Nigeria,NGA,Nigeria,Africa,CAF,WC-2018
+2018,Panama,PAN,Panama,Central America,CONCACAF,WC-2018
+2018,Peru,PER,Peru,South America,CONMEBOL,WC-2018
+2018,Poland,POL,Poland,Europe,UEFA,WC-2018
+2018,Portugal,PRT,Portugal,Europe,UEFA,WC-2018
+2018,Russia,RUS,Russia,"Europe, Asia",UEFA,WC-2018
+2018,Saudi Arabia,SAU,Saudi Arabia,Middle East,AFC,WC-2018
+2018,Senegal,SEN,Senegal,Africa,CAF,WC-2018
+2018,Serbia,SRB,Serbia,Europe,UEFA,WC-2018
+2018,South Korea,KOR,South Korea,East Asia,AFC,WC-2018
+2018,Spain,ESP,Spain,Europe,UEFA,WC-2018
+2018,Sweden,SWE,Sweden,Europe,UEFA,WC-2018
+2018,Switzerland,CHE,Switzerland,Europe,UEFA,WC-2018
+2018,Tunisia,TUN,Tunisia,Africa,CAF,WC-2018
+2018,Uruguay,URY,Uruguay,South America,CONMEBOL,WC-2018
+2022,Argentina,ARG,Argentina,South America,CONMEBOL,WC-2022
+2022,Australia,AUS,Australia,Oceania,AFC,WC-2022
+2022,Belgium,BEL,Belgium,Europe,UEFA,WC-2022
+2022,Brazil,BRA,Brazil,South America,CONMEBOL,WC-2022
+2022,Cameroon,CMR,Cameroon,Africa,CAF,WC-2022
+2022,Canada,CAN,Canada,North America,CONCACAF,WC-2022
+2022,Costa Rica,CRI,Costa Rica,Central America,CONCACAF,WC-2022
+2022,Croatia,HRV,Croatia,Europe,UEFA,WC-2022
+2022,Denmark,DNK,Denmark,Europe,UEFA,WC-2022
+2022,Ecuador,ECU,Ecuador,South America,CONMEBOL,WC-2022
+2022,England,ENG,England,Europe,UEFA,WC-2022
+2022,France,FRA,France,Europe,UEFA,WC-2022
+2022,Germany,DEU,Germany,Europe,UEFA,WC-2022
+2022,Ghana,GHA,Ghana,Africa,CAF,WC-2022
+2022,Iran,IRN,Iran,Middle East,AFC,WC-2022
+2022,Japan,JPN,Japan,East Asia,AFC,WC-2022
+2022,Mexico,MEX,Mexico,North America,CONCACAF,WC-2022
+2022,Morocco,MAR,Morocco,Africa,CAF,WC-2022
+2022,Netherlands,NLD,Netherlands,Europe,UEFA,WC-2022
+2022,Poland,POL,Poland,Europe,UEFA,WC-2022
+2022,Portugal,PRT,Portugal,Europe,UEFA,WC-2022
+2022,Qatar,QAT,Qatar,Middle East,AFC,WC-2022
+2022,Saudi Arabia,SAU,Saudi Arabia,Middle East,AFC,WC-2022
+2022,Senegal,SEN,Senegal,Africa,CAF,WC-2022
+2022,Serbia,SRB,Serbia,Europe,UEFA,WC-2022
+2022,South Korea,KOR,South Korea,East Asia,AFC,WC-2022
+2022,Spain,ESP,Spain,Europe,UEFA,WC-2022
+2022,Switzerland,CHE,Switzerland,Europe,UEFA,WC-2022
+2022,Tunisia,TUN,Tunisia,Africa,CAF,WC-2022
+2022,United States,USA,United States,North America,CONCACAF,WC-2022
+2022,Uruguay,URY,Uruguay,South America,CONMEBOL,WC-2022
+2022,Wales,WAL,Wales,Europe,UEFA,WC-2022
+2026,Algeria,ALG,Algeria,Africa,CAF,WC-2026
+2026,Argentina,ARG,Argentina,South America,CONMEBOL,WC-2026
+2026,Australia,AUS,Australia,Oceania,AFC,WC-2026
+2026,Austria,AUT,Austria,Europe,UEFA,WC-2026
+2026,Belgium,BEL,Belgium,Europe,UEFA,WC-2026
+2026,Bosnia and Herzegovina,BIH,Bosnia and Herzegovina,Europe,UEFA,WC-2026
+2026,Brazil,BRA,Brazil,South America,CONMEBOL,WC-2026
+2026,Cabo Verde,CPV,Cabo Verde,Africa,CAF,WC-2026
+2026,Canada,CAN,Canada,North America,CONCACAF,WC-2026
+2026,Colombia,COL,Colombia,South America,CONMEBOL,WC-2026
+2026,Croatia,CRO,Croatia,Europe,UEFA,WC-2026
+2026,Curaçao,CUW,Curaçao,North America,CONCACAF,WC-2026
+2026,Czechia,CZE,Czechia,Europe,UEFA,WC-2026
+2026,Côte d'Ivoire,CIV,Côte d'Ivoire,Africa,CAF,WC-2026
+2026,DR Congo,COD,DR Congo,Africa,CAF,WC-2026
+2026,Ecuador,ECU,Ecuador,South America,CONMEBOL,WC-2026
+2026,Egypt,EGY,Egypt,Africa,CAF,WC-2026
+2026,England,ENG,England,Europe,UEFA,WC-2026
+2026,France,FRA,France,Europe,UEFA,WC-2026
+2026,Germany,GER,Germany,Europe,UEFA,WC-2026
+2026,Ghana,GHA,Ghana,Africa,CAF,WC-2026
+2026,Haiti,HAI,Haiti,North America,CONCACAF,WC-2026
+2026,Iran,IRN,Iran,Asia,AFC,WC-2026
+2026,Iraq,IRQ,Iraq,Asia,AFC,WC-2026
+2026,Japan,JPN,Japan,Asia,AFC,WC-2026
+2026,Jordan,JOR,Jordan,Asia,AFC,WC-2026
+2026,Mexico,MEX,Mexico,North America,CONCACAF,WC-2026
+2026,Morocco,MAR,Morocco,Africa,CAF,WC-2026
+2026,Netherlands,NED,Netherlands,Europe,UEFA,WC-2026
+2026,New Zealand,NZL,New Zealand,Oceania,OFC,WC-2026
+2026,Norway,NOR,Norway,Europe,UEFA,WC-2026
+2026,Panama,PAN,Panama,North America,CONCACAF,WC-2026
+2026,Paraguay,PRY,Paraguay,South America,CONMEBOL,WC-2026
+2026,Portugal,POR,Portugal,Europe,UEFA,WC-2026
+2026,Qatar,QAT,Qatar,Asia,AFC,WC-2026
+2026,Saudi Arabia,SAU,Saudi Arabia,Asia,AFC,WC-2026
+2026,Scotland,SCO,Scotland,Europe,UEFA,WC-2026
+2026,Senegal,SEN,Senegal,Africa,CAF,WC-2026
+2026,South Africa,RSA,South Africa,Africa,CAF,WC-2026
+2026,South Korea,KOR,South Korea,Asia,AFC,WC-2026
+2026,Spain,ESP,Spain,Europe,UEFA,WC-2026
+2026,Sweden,SWE,Sweden,Europe,UEFA,WC-2026
+2026,Switzerland,SUI,Switzerland,Europe,UEFA,WC-2026
+2026,Tunisia,TUN,Tunisia,Africa,CAF,WC-2026
+2026,Türkiye,TUR,Türkiye,Europe,UEFA,WC-2026
+2026,United States,USA,United States,North America,CONCACAF,WC-2026
+2026,Uruguay,URU,Uruguay,South America,CONMEBOL,WC-2026
+2026,Uzbekistan,UZB,Uzbekistan,Asia,AFC,WC-2026

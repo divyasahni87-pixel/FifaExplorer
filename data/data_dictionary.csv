@@ -1,0 +1,7 @@
+file,entity,purpose,key
+tournaments.csv,Tournament dimension,One row per men's FIFA World Cup,year
+countries.csv,Country dimension,Canonical country reference plus derived appearance/title metrics,country_name
+tournament_teams.csv,Bridge/fact table,One row per country participating in a World Cup,"year,country_name"
+country_performance.csv,Country performance fact,"One row per country per World Cup; supports appearances, titles, runners-up and timelines","year,country_name"
+tournament_top_scorers.csv,Player tournament stats,Top five scorers for each tournament (ties can produce more than five rows),"year,player"
+winner_summary.csv,Aggregate,World Cup titles by champion country,country_name

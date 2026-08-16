@@ -1,0 +1,538 @@
+year,country_name,finish,final_rank,tournament_id,appearance,title,runner_up,podium
+1930,Argentina,Runner-up,2.0,WC-1930,1,0,1,1
+1930,Belgium,Participated,,WC-1930,1,0,0,0
+1930,Bolivia,Participated,,WC-1930,1,0,0,0
+1930,Brazil,Participated,,WC-1930,1,0,0,0
+1930,Chile,Participated,,WC-1930,1,0,0,0
+1930,France,Participated,,WC-1930,1,0,0,0
+1930,Mexico,Participated,,WC-1930,1,0,0,0
+1930,Paraguay,Participated,,WC-1930,1,0,0,0
+1930,Peru,Participated,,WC-1930,1,0,0,0
+1930,Romania,Participated,,WC-1930,1,0,0,0
+1930,United States,Third place,3.0,WC-1930,1,0,0,1
+1930,Uruguay,Champion,1.0,WC-1930,1,1,0,1
+1930,Yugoslavia,Fourth place,4.0,WC-1930,1,0,0,0
+1934,Argentina,Participated,,WC-1934,1,0,0,0
+1934,Austria,Fourth place,4.0,WC-1934,1,0,0,0
+1934,Belgium,Participated,,WC-1934,1,0,0,0
+1934,Brazil,Participated,,WC-1934,1,0,0,0
+1934,Czechia,Runner-up,2.0,WC-1934,1,0,1,1
+1934,Egypt,Participated,,WC-1934,1,0,0,0
+1934,France,Participated,,WC-1934,1,0,0,0
+1934,Germany,Third place,3.0,WC-1934,1,0,0,1
+1934,Hungary,Participated,,WC-1934,1,0,0,0
+1934,Italy,Champion,1.0,WC-1934,1,1,0,1
+1934,Netherlands,Participated,,WC-1934,1,0,0,0
+1934,Romania,Participated,,WC-1934,1,0,0,0
+1934,Spain,Participated,,WC-1934,1,0,0,0
+1934,Sweden,Participated,,WC-1934,1,0,0,0
+1934,Switzerland,Participated,,WC-1934,1,0,0,0
+1934,United States,Participated,,WC-1934,1,0,0,0
+1938,Belgium,Participated,,WC-1938,1,0,0,0
+1938,Brazil,Third place,3.0,WC-1938,1,0,0,1
+1938,Cuba,Participated,,WC-1938,1,0,0,0
+1938,Czechia,Participated,,WC-1938,1,0,0,0
+1938,Dutch East Indies,Participated,,WC-1938,1,0,0,0
+1938,France,Participated,,WC-1938,1,0,0,0
+1938,Germany,Participated,,WC-1938,1,0,0,0
+1938,Hungary,Runner-up,2.0,WC-1938,1,0,1,1
+1938,Italy,Champion,1.0,WC-1938,1,1,0,1
+1938,Netherlands,Participated,,WC-1938,1,0,0,0
+1938,Norway,Participated,,WC-1938,1,0,0,0
+1938,Poland,Participated,,WC-1938,1,0,0,0
+1938,Romania,Participated,,WC-1938,1,0,0,0
+1938,Sweden,Fourth place,4.0,WC-1938,1,0,0,0
+1938,Switzerland,Participated,,WC-1938,1,0,0,0
+1950,Bolivia,Participated,,WC-1950,1,0,0,0
+1950,Brazil,Runner-up,2.0,WC-1950,1,0,1,1
+1950,Chile,Participated,,WC-1950,1,0,0,0
+1950,England,Participated,,WC-1950,1,0,0,0
+1950,Italy,Participated,,WC-1950,1,0,0,0
+1950,Mexico,Participated,,WC-1950,1,0,0,0
+1950,Paraguay,Participated,,WC-1950,1,0,0,0
+1950,Spain,Fourth place,4.0,WC-1950,1,0,0,0
+1950,Sweden,Third place,3.0,WC-1950,1,0,0,1
+1950,Switzerland,Participated,,WC-1950,1,0,0,0
+1950,United States,Participated,,WC-1950,1,0,0,0
+1950,Uruguay,Champion,1.0,WC-1950,1,1,0,1
+1950,Yugoslavia,Participated,,WC-1950,1,0,0,0
+1954,Austria,Third place,3.0,WC-1954,1,0,0,1
+1954,Belgium,Participated,,WC-1954,1,0,0,0
+1954,Brazil,Participated,,WC-1954,1,0,0,0
+1954,Czechia,Participated,,WC-1954,1,0,0,0
+1954,England,Participated,,WC-1954,1,0,0,0
+1954,France,Participated,,WC-1954,1,0,0,0
+1954,Germany,Champion,1.0,WC-1954,1,1,0,1
+1954,Hungary,Runner-up,2.0,WC-1954,1,0,1,1
+1954,Italy,Participated,,WC-1954,1,0,0,0
+1954,Mexico,Participated,,WC-1954,1,0,0,0
+1954,Scotland,Participated,,WC-1954,1,0,0,0
+1954,South Korea,Participated,,WC-1954,1,0,0,0
+1954,Switzerland,Participated,,WC-1954,1,0,0,0
+1954,Türkiye,Participated,,WC-1954,1,0,0,0
+1954,Uruguay,Fourth place,4.0,WC-1954,1,0,0,0
+1954,Yugoslavia,Participated,,WC-1954,1,0,0,0
+1958,Argentina,Participated,,WC-1958,1,0,0,0
+1958,Austria,Participated,,WC-1958,1,0,0,0
+1958,Brazil,Champion,1.0,WC-1958,1,1,0,1
+1958,Czechia,Participated,,WC-1958,1,0,0,0
+1958,England,Participated,,WC-1958,1,0,0,0
+1958,France,Third place,3.0,WC-1958,1,0,0,1
+1958,Germany,Fourth place,4.0,WC-1958,1,0,0,0
+1958,Hungary,Participated,,WC-1958,1,0,0,0
+1958,Mexico,Participated,,WC-1958,1,0,0,0
+1958,Northern Ireland,Participated,,WC-1958,1,0,0,0
+1958,Paraguay,Participated,,WC-1958,1,0,0,0
+1958,Scotland,Participated,,WC-1958,1,0,0,0
+1958,Soviet Union,Participated,,WC-1958,1,0,0,0
+1958,Sweden,Runner-up,2.0,WC-1958,1,0,1,1
+1958,Wales,Participated,,WC-1958,1,0,0,0
+1958,Yugoslavia,Participated,,WC-1958,1,0,0,0
+1962,Argentina,Participated,,WC-1962,1,0,0,0
+1962,Brazil,Champion,1.0,WC-1962,1,1,0,1
+1962,Bulgaria,Participated,,WC-1962,1,0,0,0
+1962,Chile,Third place,3.0,WC-1962,1,0,0,1
+1962,Colombia,Participated,,WC-1962,1,0,0,0
+1962,Czechia,Runner-up,2.0,WC-1962,1,0,1,1
+1962,England,Participated,,WC-1962,1,0,0,0
+1962,Germany,Participated,,WC-1962,1,0,0,0
+1962,Hungary,Participated,,WC-1962,1,0,0,0
+1962,Italy,Participated,,WC-1962,1,0,0,0
+1962,Mexico,Participated,,WC-1962,1,0,0,0
+1962,Soviet Union,Participated,,WC-1962,1,0,0,0
+1962,Spain,Participated,,WC-1962,1,0,0,0
+1962,Switzerland,Participated,,WC-1962,1,0,0,0
+1962,Uruguay,Participated,,WC-1962,1,0,0,0
+1962,Yugoslavia,Fourth place,4.0,WC-1962,1,0,0,0
+1966,Argentina,Participated,,WC-1966,1,0,0,0
+1966,Brazil,Participated,,WC-1966,1,0,0,0
+1966,Bulgaria,Participated,,WC-1966,1,0,0,0
+1966,Chile,Participated,,WC-1966,1,0,0,0
+1966,England,Champion,1.0,WC-1966,1,1,0,1
+1966,France,Participated,,WC-1966,1,0,0,0
+1966,Germany,Runner-up,2.0,WC-1966,1,0,1,1
+1966,Hungary,Participated,,WC-1966,1,0,0,0
+1966,Italy,Participated,,WC-1966,1,0,0,0
+1966,Mexico,Participated,,WC-1966,1,0,0,0
+1966,North Korea,Participated,,WC-1966,1,0,0,0
+1966,Portugal,Third place,3.0,WC-1966,1,0,0,1
+1966,Soviet Union,Fourth place,4.0,WC-1966,1,0,0,0
+1966,Spain,Participated,,WC-1966,1,0,0,0
+1966,Switzerland,Participated,,WC-1966,1,0,0,0
+1966,Uruguay,Participated,,WC-1966,1,0,0,0
+1970,Belgium,Participated,,WC-1970,1,0,0,0
+1970,Brazil,Champion,1.0,WC-1970,1,1,0,1
+1970,Bulgaria,Participated,,WC-1970,1,0,0,0
+1970,Czechia,Participated,,WC-1970,1,0,0,0
+1970,El Salvador,Participated,,WC-1970,1,0,0,0
+1970,England,Participated,,WC-1970,1,0,0,0
+1970,Germany,Third place,3.0,WC-1970,1,0,0,1
+1970,Israel,Participated,,WC-1970,1,0,0,0
+1970,Italy,Runner-up,2.0,WC-1970,1,0,1,1
+1970,Mexico,Participated,,WC-1970,1,0,0,0
+1970,Morocco,Participated,,WC-1970,1,0,0,0
+1970,Peru,Participated,,WC-1970,1,0,0,0
+1970,Romania,Participated,,WC-1970,1,0,0,0
+1970,Soviet Union,Participated,,WC-1970,1,0,0,0
+1970,Sweden,Participated,,WC-1970,1,0,0,0
+1970,Uruguay,Fourth place,4.0,WC-1970,1,0,0,0
+1974,Argentina,Participated,,WC-1974,1,0,0,0
+1974,Australia,Participated,,WC-1974,1,0,0,0
+1974,Brazil,Fourth place,4.0,WC-1974,1,0,0,0
+1974,Bulgaria,Participated,,WC-1974,1,0,0,0
+1974,Chile,Participated,,WC-1974,1,0,0,0
+1974,DR Congo,Participated,,WC-1974,1,0,0,0
+1974,East Germany,Participated,,WC-1974,1,0,0,0
+1974,Germany,Champion,1.0,WC-1974,1,1,0,1
+1974,Haiti,Participated,,WC-1974,1,0,0,0
+1974,Italy,Participated,,WC-1974,1,0,0,0
+1974,Netherlands,Runner-up,2.0,WC-1974,1,0,1,1
+1974,Poland,Third place,3.0,WC-1974,1,0,0,1
+1974,Scotland,Participated,,WC-1974,1,0,0,0
+1974,Sweden,Participated,,WC-1974,1,0,0,0
+1974,Uruguay,Participated,,WC-1974,1,0,0,0
+1974,Yugoslavia,Participated,,WC-1974,1,0,0,0
+1978,Argentina,Champion,1.0,WC-1978,1,1,0,1
+1978,Austria,Participated,,WC-1978,1,0,0,0
+1978,Brazil,Third place,3.0,WC-1978,1,0,0,1
+1978,France,Participated,,WC-1978,1,0,0,0
+1978,Germany,Participated,,WC-1978,1,0,0,0
+1978,Hungary,Participated,,WC-1978,1,0,0,0
+1978,Iran,Participated,,WC-1978,1,0,0,0
+1978,Italy,Fourth place,4.0,WC-1978,1,0,0,0
+1978,Mexico,Participated,,WC-1978,1,0,0,0
+1978,Netherlands,Runner-up,2.0,WC-1978,1,0,1,1
+1978,Peru,Participated,,WC-1978,1,0,0,0
+1978,Poland,Participated,,WC-1978,1,0,0,0
+1978,Scotland,Participated,,WC-1978,1,0,0,0
+1978,Spain,Participated,,WC-1978,1,0,0,0
+1978,Sweden,Participated,,WC-1978,1,0,0,0
+1978,Tunisia,Participated,,WC-1978,1,0,0,0
+1982,Algeria,Participated,,WC-1982,1,0,0,0
+1982,Argentina,Participated,,WC-1982,1,0,0,0
+1982,Austria,Participated,,WC-1982,1,0,0,0
+1982,Belgium,Participated,,WC-1982,1,0,0,0
+1982,Brazil,Participated,,WC-1982,1,0,0,0
+1982,Cameroon,Participated,,WC-1982,1,0,0,0
+1982,Chile,Participated,,WC-1982,1,0,0,0
+1982,Czechia,Participated,,WC-1982,1,0,0,0
+1982,El Salvador,Participated,,WC-1982,1,0,0,0
+1982,England,Participated,,WC-1982,1,0,0,0
+1982,France,Fourth place,4.0,WC-1982,1,0,0,0
+1982,Germany,Runner-up,2.0,WC-1982,1,0,1,1
+1982,Honduras,Participated,,WC-1982,1,0,0,0
+1982,Hungary,Participated,,WC-1982,1,0,0,0
+1982,Italy,Champion,1.0,WC-1982,1,1,0,1
+1982,Kuwait,Participated,,WC-1982,1,0,0,0
+1982,New Zealand,Participated,,WC-1982,1,0,0,0
+1982,Northern Ireland,Participated,,WC-1982,1,0,0,0
+1982,Peru,Participated,,WC-1982,1,0,0,0
+1982,Poland,Third place,3.0,WC-1982,1,0,0,1
+1982,Scotland,Participated,,WC-1982,1,0,0,0
+1982,Soviet Union,Participated,,WC-1982,1,0,0,0
+1982,Spain,Participated,,WC-1982,1,0,0,0
+1982,Yugoslavia,Participated,,WC-1982,1,0,0,0
+1986,Algeria,Participated,,WC-1986,1,0,0,0
+1986,Argentina,Champion,1.0,WC-1986,1,1,0,1
+1986,Belgium,Fourth place,4.0,WC-1986,1,0,0,0
+1986,Brazil,Participated,,WC-1986,1,0,0,0
+1986,Bulgaria,Participated,,WC-1986,1,0,0,0
+1986,Canada,Participated,,WC-1986,1,0,0,0
+1986,Denmark,Participated,,WC-1986,1,0,0,0
+1986,England,Participated,,WC-1986,1,0,0,0
+1986,France,Third place,3.0,WC-1986,1,0,0,1
+1986,Germany,Runner-up,2.0,WC-1986,1,0,1,1
+1986,Hungary,Participated,,WC-1986,1,0,0,0
+1986,Iraq,Participated,,WC-1986,1,0,0,0
+1986,Italy,Participated,,WC-1986,1,0,0,0
+1986,Mexico,Participated,,WC-1986,1,0,0,0
+1986,Morocco,Participated,,WC-1986,1,0,0,0
+1986,Northern Ireland,Participated,,WC-1986,1,0,0,0
+1986,Paraguay,Participated,,WC-1986,1,0,0,0
+1986,Poland,Participated,,WC-1986,1,0,0,0
+1986,Portugal,Participated,,WC-1986,1,0,0,0
+1986,Scotland,Participated,,WC-1986,1,0,0,0
+1986,South Korea,Participated,,WC-1986,1,0,0,0
+1986,Soviet Union,Participated,,WC-1986,1,0,0,0
+1986,Spain,Participated,,WC-1986,1,0,0,0
+1986,Uruguay,Participated,,WC-1986,1,0,0,0
+1990,Argentina,Runner-up,2.0,WC-1990,1,0,1,1
+1990,Austria,Participated,,WC-1990,1,0,0,0
+1990,Belgium,Participated,,WC-1990,1,0,0,0
+1990,Brazil,Participated,,WC-1990,1,0,0,0
+1990,Cameroon,Participated,,WC-1990,1,0,0,0
+1990,Colombia,Participated,,WC-1990,1,0,0,0
+1990,Costa Rica,Participated,,WC-1990,1,0,0,0
+1990,Czechia,Participated,,WC-1990,1,0,0,0
+1990,Egypt,Participated,,WC-1990,1,0,0,0
+1990,England,Fourth place,4.0,WC-1990,1,0,0,0
+1990,Germany,Champion,1.0,WC-1990,1,1,0,1
+1990,Italy,Third place,3.0,WC-1990,1,0,0,1
+1990,Netherlands,Participated,,WC-1990,1,0,0,0
+1990,Republic of Ireland,Participated,,WC-1990,1,0,0,0
+1990,Romania,Participated,,WC-1990,1,0,0,0
+1990,Scotland,Participated,,WC-1990,1,0,0,0
+1990,South Korea,Participated,,WC-1990,1,0,0,0
+1990,Soviet Union,Participated,,WC-1990,1,0,0,0
+1990,Spain,Participated,,WC-1990,1,0,0,0
+1990,Sweden,Participated,,WC-1990,1,0,0,0
+1990,United Arab Emirates,Participated,,WC-1990,1,0,0,0
+1990,United States,Participated,,WC-1990,1,0,0,0
+1990,Uruguay,Participated,,WC-1990,1,0,0,0
+1990,Yugoslavia,Participated,,WC-1990,1,0,0,0
+1994,Argentina,Participated,,WC-1994,1,0,0,0
+1994,Belgium,Participated,,WC-1994,1,0,0,0
+1994,Bolivia,Participated,,WC-1994,1,0,0,0
+1994,Brazil,Champion,1.0,WC-1994,1,1,0,1
+1994,Bulgaria,Fourth place,4.0,WC-1994,1,0,0,0
+1994,Cameroon,Participated,,WC-1994,1,0,0,0
+1994,Colombia,Participated,,WC-1994,1,0,0,0
+1994,Germany,Participated,,WC-1994,1,0,0,0
+1994,Greece,Participated,,WC-1994,1,0,0,0
+1994,Italy,Runner-up,2.0,WC-1994,1,0,1,1
+1994,Mexico,Participated,,WC-1994,1,0,0,0
+1994,Morocco,Participated,,WC-1994,1,0,0,0
+1994,Netherlands,Participated,,WC-1994,1,0,0,0
+1994,Nigeria,Participated,,WC-1994,1,0,0,0
+1994,Norway,Participated,,WC-1994,1,0,0,0
+1994,Republic of Ireland,Participated,,WC-1994,1,0,0,0
+1994,Romania,Participated,,WC-1994,1,0,0,0
+1994,Russia,Participated,,WC-1994,1,0,0,0
+1994,Saudi Arabia,Participated,,WC-1994,1,0,0,0
+1994,South Korea,Participated,,WC-1994,1,0,0,0
+1994,Spain,Participated,,WC-1994,1,0,0,0
+1994,Sweden,Third place,3.0,WC-1994,1,0,0,1
+1994,Switzerland,Participated,,WC-1994,1,0,0,0
+1994,United States,Participated,,WC-1994,1,0,0,0
+1998,Argentina,Participated,,WC-1998,1,0,0,0
+1998,Austria,Participated,,WC-1998,1,0,0,0
+1998,Belgium,Participated,,WC-1998,1,0,0,0
+1998,Brazil,Runner-up,2.0,WC-1998,1,0,1,1
+1998,Bulgaria,Participated,,WC-1998,1,0,0,0
+1998,Cameroon,Participated,,WC-1998,1,0,0,0
+1998,Chile,Participated,,WC-1998,1,0,0,0
+1998,Colombia,Participated,,WC-1998,1,0,0,0
+1998,Croatia,Third place,3.0,WC-1998,1,0,0,1
+1998,Denmark,Participated,,WC-1998,1,0,0,0
+1998,England,Participated,,WC-1998,1,0,0,0
+1998,France,Champion,1.0,WC-1998,1,1,0,1
+1998,Germany,Participated,,WC-1998,1,0,0,0
+1998,Iran,Participated,,WC-1998,1,0,0,0
+1998,Italy,Participated,,WC-1998,1,0,0,0
+1998,Jamaica,Participated,,WC-1998,1,0,0,0
+1998,Japan,Participated,,WC-1998,1,0,0,0
+1998,Mexico,Participated,,WC-1998,1,0,0,0
+1998,Morocco,Participated,,WC-1998,1,0,0,0
+1998,Netherlands,Fourth place,4.0,WC-1998,1,0,0,0
+1998,Nigeria,Participated,,WC-1998,1,0,0,0
+1998,Norway,Participated,,WC-1998,1,0,0,0
+1998,Paraguay,Participated,,WC-1998,1,0,0,0
+1998,Romania,Participated,,WC-1998,1,0,0,0
+1998,Saudi Arabia,Participated,,WC-1998,1,0,0,0
+1998,Scotland,Participated,,WC-1998,1,0,0,0
+1998,South Africa,Participated,,WC-1998,1,0,0,0
+1998,South Korea,Participated,,WC-1998,1,0,0,0
+1998,Spain,Participated,,WC-1998,1,0,0,0
+1998,Tunisia,Participated,,WC-1998,1,0,0,0
+1998,United States,Participated,,WC-1998,1,0,0,0
+1998,Yugoslavia,Participated,,WC-1998,1,0,0,0
+2002,Argentina,Participated,,WC-2002,1,0,0,0
+2002,Belgium,Participated,,WC-2002,1,0,0,0
+2002,Brazil,Champion,1.0,WC-2002,1,1,0,1
+2002,Cameroon,Participated,,WC-2002,1,0,0,0
+2002,China,Participated,,WC-2002,1,0,0,0
+2002,Costa Rica,Participated,,WC-2002,1,0,0,0
+2002,Croatia,Participated,,WC-2002,1,0,0,0
+2002,Denmark,Participated,,WC-2002,1,0,0,0
+2002,Ecuador,Participated,,WC-2002,1,0,0,0
+2002,England,Participated,,WC-2002,1,0,0,0
+2002,France,Participated,,WC-2002,1,0,0,0
+2002,Germany,Runner-up,2.0,WC-2002,1,0,1,1
+2002,Italy,Participated,,WC-2002,1,0,0,0
+2002,Japan,Participated,,WC-2002,1,0,0,0
+2002,Mexico,Participated,,WC-2002,1,0,0,0
+2002,Nigeria,Participated,,WC-2002,1,0,0,0
+2002,Paraguay,Participated,,WC-2002,1,0,0,0
+2002,Poland,Participated,,WC-2002,1,0,0,0
+2002,Portugal,Participated,,WC-2002,1,0,0,0
+2002,Republic of Ireland,Participated,,WC-2002,1,0,0,0
+2002,Russia,Participated,,WC-2002,1,0,0,0
+2002,Saudi Arabia,Participated,,WC-2002,1,0,0,0
+2002,Senegal,Participated,,WC-2002,1,0,0,0
+2002,Slovenia,Participated,,WC-2002,1,0,0,0
+2002,South Africa,Participated,,WC-2002,1,0,0,0
+2002,South Korea,Fourth place,4.0,WC-2002,1,0,0,0
+2002,Spain,Participated,,WC-2002,1,0,0,0
+2002,Sweden,Participated,,WC-2002,1,0,0,0
+2002,Tunisia,Participated,,WC-2002,1,0,0,0
+2002,Türkiye,Third place,3.0,WC-2002,1,0,0,1
+2002,United States,Participated,,WC-2002,1,0,0,0
+2002,Uruguay,Participated,,WC-2002,1,0,0,0
+2006,Angola,Participated,,WC-2006,1,0,0,0
+2006,Argentina,Participated,,WC-2006,1,0,0,0
+2006,Australia,Participated,,WC-2006,1,0,0,0
+2006,Brazil,Participated,,WC-2006,1,0,0,0
+2006,Costa Rica,Participated,,WC-2006,1,0,0,0
+2006,Croatia,Participated,,WC-2006,1,0,0,0
+2006,Czechia,Participated,,WC-2006,1,0,0,0
+2006,Côte d'Ivoire,Participated,,WC-2006,1,0,0,0
+2006,Ecuador,Participated,,WC-2006,1,0,0,0
+2006,England,Participated,,WC-2006,1,0,0,0
+2006,France,Runner-up,2.0,WC-2006,1,0,1,1
+2006,Germany,Third place,3.0,WC-2006,1,0,0,1
+2006,Ghana,Participated,,WC-2006,1,0,0,0
+2006,Iran,Participated,,WC-2006,1,0,0,0
+2006,Italy,Champion,1.0,WC-2006,1,1,0,1
+2006,Japan,Participated,,WC-2006,1,0,0,0
+2006,Mexico,Participated,,WC-2006,1,0,0,0
+2006,Netherlands,Participated,,WC-2006,1,0,0,0
+2006,Paraguay,Participated,,WC-2006,1,0,0,0
+2006,Poland,Participated,,WC-2006,1,0,0,0
+2006,Portugal,Fourth place,4.0,WC-2006,1,0,0,0
+2006,Saudi Arabia,Participated,,WC-2006,1,0,0,0
+2006,Serbia and Montenegro,Participated,,WC-2006,1,0,0,0
+2006,South Korea,Participated,,WC-2006,1,0,0,0
+2006,Spain,Participated,,WC-2006,1,0,0,0
+2006,Sweden,Participated,,WC-2006,1,0,0,0
+2006,Switzerland,Participated,,WC-2006,1,0,0,0
+2006,Togo,Participated,,WC-2006,1,0,0,0
+2006,Trinidad and Tobago,Participated,,WC-2006,1,0,0,0
+2006,Tunisia,Participated,,WC-2006,1,0,0,0
+2006,Ukraine,Participated,,WC-2006,1,0,0,0
+2006,United States,Participated,,WC-2006,1,0,0,0
+2010,Algeria,Participated,,WC-2010,1,0,0,0
+2010,Argentina,Participated,,WC-2010,1,0,0,0
+2010,Australia,Participated,,WC-2010,1,0,0,0
+2010,Brazil,Participated,,WC-2010,1,0,0,0
+2010,Cameroon,Participated,,WC-2010,1,0,0,0
+2010,Chile,Participated,,WC-2010,1,0,0,0
+2010,Côte d'Ivoire,Participated,,WC-2010,1,0,0,0
+2010,Denmark,Participated,,WC-2010,1,0,0,0
+2010,England,Participated,,WC-2010,1,0,0,0
+2010,France,Participated,,WC-2010,1,0,0,0
+2010,Germany,Third place,3.0,WC-2010,1,0,0,1
+2010,Ghana,Participated,,WC-2010,1,0,0,0
+2010,Greece,Participated,,WC-2010,1,0,0,0
+2010,Honduras,Participated,,WC-2010,1,0,0,0
+2010,Italy,Participated,,WC-2010,1,0,0,0
+2010,Japan,Participated,,WC-2010,1,0,0,0
+2010,Mexico,Participated,,WC-2010,1,0,0,0
+2010,Netherlands,Runner-up,2.0,WC-2010,1,0,1,1
+2010,New Zealand,Participated,,WC-2010,1,0,0,0
+2010,Nigeria,Participated,,WC-2010,1,0,0,0
+2010,North Korea,Participated,,WC-2010,1,0,0,0
+2010,Paraguay,Participated,,WC-2010,1,0,0,0
+2010,Portugal,Participated,,WC-2010,1,0,0,0
+2010,Serbia,Participated,,WC-2010,1,0,0,0
+2010,Slovakia,Participated,,WC-2010,1,0,0,0
+2010,Slovenia,Participated,,WC-2010,1,0,0,0
+2010,South Africa,Participated,,WC-2010,1,0,0,0
+2010,South Korea,Participated,,WC-2010,1,0,0,0
+2010,Spain,Champion,1.0,WC-2010,1,1,0,1
+2010,Switzerland,Participated,,WC-2010,1,0,0,0
+2010,United States,Participated,,WC-2010,1,0,0,0
+2010,Uruguay,Fourth place,4.0,WC-2010,1,0,0,0
+2014,Algeria,Participated,,WC-2014,1,0,0,0
+2014,Argentina,Runner-up,2.0,WC-2014,1,0,1,1
+2014,Australia,Participated,,WC-2014,1,0,0,0
+2014,Belgium,Participated,,WC-2014,1,0,0,0
+2014,Bosnia and Herzegovina,Participated,,WC-2014,1,0,0,0
+2014,Brazil,Fourth place,4.0,WC-2014,1,0,0,0
+2014,Cameroon,Participated,,WC-2014,1,0,0,0
+2014,Chile,Participated,,WC-2014,1,0,0,0
+2014,Colombia,Participated,,WC-2014,1,0,0,0
+2014,Costa Rica,Participated,,WC-2014,1,0,0,0
+2014,Croatia,Participated,,WC-2014,1,0,0,0
+2014,Côte d'Ivoire,Participated,,WC-2014,1,0,0,0
+2014,Ecuador,Participated,,WC-2014,1,0,0,0
+2014,England,Participated,,WC-2014,1,0,0,0
+2014,France,Participated,,WC-2014,1,0,0,0
+2014,Germany,Champion,1.0,WC-2014,1,1,0,1
+2014,Ghana,Participated,,WC-2014,1,0,0,0
+2014,Greece,Participated,,WC-2014,1,0,0,0
+2014,Honduras,Participated,,WC-2014,1,0,0,0
+2014,Iran,Participated,,WC-2014,1,0,0,0
+2014,Italy,Participated,,WC-2014,1,0,0,0
+2014,Japan,Participated,,WC-2014,1,0,0,0
+2014,Mexico,Participated,,WC-2014,1,0,0,0
+2014,Netherlands,Third place,3.0,WC-2014,1,0,0,1
+2014,Nigeria,Participated,,WC-2014,1,0,0,0
+2014,Portugal,Participated,,WC-2014,1,0,0,0
+2014,Russia,Participated,,WC-2014,1,0,0,0
+2014,South Korea,Participated,,WC-2014,1,0,0,0
+2014,Spain,Participated,,WC-2014,1,0,0,0
+2014,Switzerland,Participated,,WC-2014,1,0,0,0
+2014,United States,Participated,,WC-2014,1,0,0,0
+2014,Uruguay,Participated,,WC-2014,1,0,0,0
+2018,Argentina,Participated,,WC-2018,1,0,0,0
+2018,Australia,Participated,,WC-2018,1,0,0,0
+2018,Belgium,Third place,3.0,WC-2018,1,0,0,1
+2018,Brazil,Participated,,WC-2018,1,0,0,0
+2018,Colombia,Participated,,WC-2018,1,0,0,0
+2018,Costa Rica,Participated,,WC-2018,1,0,0,0
+2018,Croatia,Runner-up,2.0,WC-2018,1,0,1,1
+2018,Denmark,Participated,,WC-2018,1,0,0,0
+2018,Egypt,Participated,,WC-2018,1,0,0,0
+2018,England,Fourth place,4.0,WC-2018,1,0,0,0
+2018,France,Champion,1.0,WC-2018,1,1,0,1
+2018,Germany,Participated,,WC-2018,1,0,0,0
+2018,Iceland,Participated,,WC-2018,1,0,0,0
+2018,Iran,Participated,,WC-2018,1,0,0,0
+2018,Japan,Participated,,WC-2018,1,0,0,0
+2018,Mexico,Participated,,WC-2018,1,0,0,0
+2018,Morocco,Participated,,WC-2018,1,0,0,0
+2018,Nigeria,Participated,,WC-2018,1,0,0,0
+2018,Panama,Participated,,WC-2018,1,0,0,0
+2018,Peru,Participated,,WC-2018,1,0,0,0
+2018,Poland,Participated,,WC-2018,1,0,0,0
+2018,Portugal,Participated,,WC-2018,1,0,0,0
+2018,Russia,Participated,,WC-2018,1,0,0,0
+2018,Saudi Arabia,Participated,,WC-2018,1,0,0,0
+2018,Senegal,Participated,,WC-2018,1,0,0,0
+2018,Serbia,Participated,,WC-2018,1,0,0,0
+2018,South Korea,Participated,,WC-2018,1,0,0,0
+2018,Spain,Participated,,WC-2018,1,0,0,0
+2018,Sweden,Participated,,WC-2018,1,0,0,0
+2018,Switzerland,Participated,,WC-2018,1,0,0,0
+2018,Tunisia,Participated,,WC-2018,1,0,0,0
+2018,Uruguay,Participated,,WC-2018,1,0,0,0
+2022,Argentina,Champion,1.0,WC-2022,1,1,0,1
+2022,Australia,Participated,,WC-2022,1,0,0,0
+2022,Belgium,Participated,,WC-2022,1,0,0,0
+2022,Brazil,Participated,,WC-2022,1,0,0,0
+2022,Cameroon,Participated,,WC-2022,1,0,0,0
+2022,Canada,Participated,,WC-2022,1,0,0,0
+2022,Costa Rica,Participated,,WC-2022,1,0,0,0
+2022,Croatia,Third place,3.0,WC-2022,1,0,0,1
+2022,Denmark,Participated,,WC-2022,1,0,0,0
+2022,Ecuador,Participated,,WC-2022,1,0,0,0
+2022,England,Participated,,WC-2022,1,0,0,0
+2022,France,Runner-up,2.0,WC-2022,1,0,1,1
+2022,Germany,Participated,,WC-2022,1,0,0,0
+2022,Ghana,Participated,,WC-2022,1,0,0,0
+2022,Iran,Participated,,WC-2022,1,0,0,0
+2022,Japan,Participated,,WC-2022,1,0,0,0
+2022,Mexico,Participated,,WC-2022,1,0,0,0
+2022,Morocco,Fourth place,4.0,WC-2022,1,0,0,0
+2022,Netherlands,Participated,,WC-2022,1,0,0,0
+2022,Poland,Participated,,WC-2022,1,0,0,0
+2022,Portugal,Participated,,WC-2022,1,0,0,0
+2022,Qatar,Participated,,WC-2022,1,0,0,0
+2022,Saudi Arabia,Participated,,WC-2022,1,0,0,0
+2022,Senegal,Participated,,WC-2022,1,0,0,0
+2022,Serbia,Participated,,WC-2022,1,0,0,0
+2022,South Korea,Participated,,WC-2022,1,0,0,0
+2022,Spain,Participated,,WC-2022,1,0,0,0
+2022,Switzerland,Participated,,WC-2022,1,0,0,0
+2022,Tunisia,Participated,,WC-2022,1,0,0,0
+2022,United States,Participated,,WC-2022,1,0,0,0
+2022,Uruguay,Participated,,WC-2022,1,0,0,0
+2022,Wales,Participated,,WC-2022,1,0,0,0
+2026,Algeria,Participated,,WC-2026,1,0,0,0
+2026,Argentina,Runner-up,2.0,WC-2026,1,0,1,1
+2026,Australia,Participated,,WC-2026,1,0,0,0
+2026,Austria,Participated,,WC-2026,1,0,0,0
+2026,Belgium,Participated,,WC-2026,1,0,0,0
+2026,Bosnia and Herzegovina,Participated,,WC-2026,1,0,0,0
+2026,Brazil,Participated,,WC-2026,1,0,0,0
+2026,Cabo Verde,Participated,,WC-2026,1,0,0,0
+2026,Canada,Participated,,WC-2026,1,0,0,0
+2026,Colombia,Participated,,WC-2026,1,0,0,0
+2026,Croatia,Participated,,WC-2026,1,0,0,0
+2026,Curaçao,Participated,,WC-2026,1,0,0,0
+2026,Czechia,Participated,,WC-2026,1,0,0,0
+2026,Côte d'Ivoire,Participated,,WC-2026,1,0,0,0
+2026,DR Congo,Participated,,WC-2026,1,0,0,0
+2026,Ecuador,Participated,,WC-2026,1,0,0,0
+2026,Egypt,Participated,,WC-2026,1,0,0,0
+2026,England,Third place,3.0,WC-2026,1,0,0,1
+2026,France,Fourth place,4.0,WC-2026,1,0,0,0
+2026,Germany,Participated,,WC-2026,1,0,0,0
+2026,Ghana,Participated,,WC-2026,1,0,0,0
+2026,Haiti,Participated,,WC-2026,1,0,0,0
+2026,Iran,Participated,,WC-2026,1,0,0,0
+2026,Iraq,Participated,,WC-2026,1,0,0,0
+2026,Japan,Participated,,WC-2026,1,0,0,0
+2026,Jordan,Participated,,WC-2026,1,0,0,0
+2026,Mexico,Participated,,WC-2026,1,0,0,0
+2026,Morocco,Participated,,WC-2026,1,0,0,0
+2026,Netherlands,Participated,,WC-2026,1,0,0,0
+2026,New Zealand,Participated,,WC-2026,1,0,0,0
+2026,Norway,Participated,,WC-2026,1,0,0,0
+2026,Panama,Participated,,WC-2026,1,0,0,0
+2026,Paraguay,Participated,,WC-2026,1,0,0,0
+2026,Portugal,Participated,,WC-2026,1,0,0,0
+2026,Qatar,Participated,,WC-2026,1,0,0,0
+2026,Saudi Arabia,Participated,,WC-2026,1,0,0,0
+2026,Scotland,Participated,,WC-2026,1,0,0,0
+2026,Senegal,Participated,,WC-2026,1,0,0,0
+2026,South Africa,Participated,,WC-2026,1,0,0,0
+2026,South Korea,Participated,,WC-2026,1,0,0,0
+2026,Spain,Champion,1.0,WC-2026,1,1,0,1
+2026,Sweden,Participated,,WC-2026,1,0,0,0
+2026,Switzerland,Participated,,WC-2026,1,0,0,0
+2026,Tunisia,Participated,,WC-2026,1,0,0,0
+2026,Türkiye,Participated,,WC-2026,1,0,0,0
+2026,United States,Participated,,WC-2026,1,0,0,0
+2026,Uruguay,Participated,,WC-2026,1,0,0,0
+2026,Uzbekistan,Participated,,WC-2026,1,0,0,0

@@ -1,0 +1,151 @@
+year,tournament_id,player,team_name,goals,rank
+1930,WC-1930,Guillermo Stábile,Argentina,8,1
+1930,WC-1930,Pedro Cea,Uruguay,5,2
+1930,WC-1930,Bert Patenaude,United States,4,3
+1930,WC-1930,Carlos Peucelle,Argentina,3,4
+1930,WC-1930,Ivan Bek,Yugoslavia,3,4
+1930,WC-1930,Peregrino Anselmo,Uruguay,3,4
+1930,WC-1930,Preguinho,Brazil,3,4
+1934,WC-1934,Oldřich Nejedlý,Czechoslovakia,5,1
+1934,WC-1934,Angelo Schiavio,Italy,4,2
+1934,WC-1934,Edmund Conen,Germany,4,2
+1934,WC-1934,Leopold Kielholz,Switzerland,3,4
+1934,WC-1934,Raimundo Orsi,Italy,3,4
+1938,WC-1938,Leônidas,Brazil,7,1
+1938,WC-1938,Gyula Zsengellér,Hungary,5,2
+1938,WC-1938,György Sárosi,Hungary,5,2
+1938,WC-1938,Silvio Piola,Italy,5,2
+1938,WC-1938,Ernst Wilimowski,Poland,4,5
+1938,WC-1938,Gino Colaussi,Italy,4,5
+1950,WC-1950,Ademir,Brazil,9,1
+1950,WC-1950,Oscar Míguez,Uruguay,5,2
+1950,WC-1950,Alcides Ghiggia,Uruguay,4,3
+1950,WC-1950,Chico,Brazil,4,3
+1950,WC-1950,Estanislau Basora,Spain,4,3
+1950,WC-1950,Telmo Zarra,Spain,4,3
+1954,WC-1954,Sándor Kocsis,Hungary,11,1
+1954,WC-1954,Erich Probst,Austria,6,2
+1954,WC-1954,Josef Hügi,Switzerland,6,2
+1954,WC-1954,Max Morlock,West Germany,6,2
+1954,WC-1954,Carlos Borges,Uruguay,4,5
+1954,WC-1954,Ferenc Puskás,Hungary,4,5
+1954,WC-1954,Hans Schäfer,West Germany,4,5
+1954,WC-1954,Helmut Rahn,West Germany,4,5
+1954,WC-1954,Nándor Hidegkuti,Hungary,4,5
+1954,WC-1954,Ottmar Walter,West Germany,4,5
+1954,WC-1954,Robert Ballaman,Switzerland,4,5
+1958,WC-1958,Just Fontaine,France,13,1
+1958,WC-1958,Helmut Rahn,West Germany,6,2
+1958,WC-1958,Pelé,Brazil,6,2
+1958,WC-1958,Peter McParland,Northern Ireland,5,4
+1958,WC-1958,Vavá,Brazil,5,4
+1962,WC-1962,Dražan Jerković,Yugoslavia,4,1
+1962,WC-1962,Flórián Albert,Hungary,4,1
+1962,WC-1962,Garrincha,Brazil,4,1
+1962,WC-1962,Leonel Sánchez,Chile,4,1
+1962,WC-1962,Valentin Ivanov,Soviet Union,4,1
+1962,WC-1962,Vavá,Brazil,4,1
+1966,WC-1966,Eusébio,Portugal,9,1
+1966,WC-1966,Helmut Haller,West Germany,6,2
+1966,WC-1966,Ferenc Bene,Hungary,4,3
+1966,WC-1966,Franz Beckenbauer,West Germany,4,3
+1966,WC-1966,Geoff Hurst,England,4,3
+1966,WC-1966,Valeriy Porkujan,Soviet Union,4,3
+1970,WC-1970,Gerd Müller,West Germany,10,1
+1970,WC-1970,Jairzinho,Brazil,7,2
+1970,WC-1970,Teófilo Cubillas,Peru,5,3
+1970,WC-1970,Anatoliy Byshovets,Soviet Union,4,4
+1970,WC-1970,Pelé,Brazil,4,4
+1974,WC-1974,Grzegorz Lato,Poland,7,1
+1974,WC-1974,Andrzej Szarmach,Poland,5,2
+1974,WC-1974,Johan Neeskens,Netherlands,5,2
+1974,WC-1974,Gerd Müller,West Germany,4,4
+1974,WC-1974,Johnny Rep,Netherlands,4,4
+1974,WC-1974,Ralf Edström,Sweden,4,4
+1978,WC-1978,Mario Kempes,Argentina,6,1
+1978,WC-1978,Rob Rensenbrink,Netherlands,5,2
+1978,WC-1978,Teófilo Cubillas,Peru,5,2
+1978,WC-1978,Hans Krankl,Austria,4,4
+1978,WC-1978,Leopoldo Luque,Argentina,4,4
+1982,WC-1982,Paolo Rossi,Italy,6,1
+1982,WC-1982,Karl-Heinz Rummenigge,West Germany,5,2
+1982,WC-1982,Zbigniew Boniek,Poland,4,3
+1982,WC-1982,Zico,Brazil,4,3
+1982,WC-1982,Alain Giresse,France,3,5
+1982,WC-1982,Falcão,Brazil,3,5
+1982,WC-1982,Gerry Armstrong,Northern Ireland,3,5
+1982,WC-1982,László Kiss,Hungary,3,5
+1986,WC-1986,Gary Lineker,England,6,1
+1986,WC-1986,Careca,Brazil,5,2
+1986,WC-1986,Diego Maradona,Argentina,5,2
+1986,WC-1986,Emilio Butragueño,Spain,5,2
+1986,WC-1986,Alessandro Altobelli,Italy,4,5
+1986,WC-1986,Ihor Belanov,Soviet Union,4,5
+1986,WC-1986,Jorge Valdano,Argentina,4,5
+1986,WC-1986,Preben Elkjær,Denmark,4,5
+1990,WC-1990,Salvatore Schillaci,Italy,6,1
+1990,WC-1990,Tomáš Skuhravý,Czechoslovakia,5,2
+1990,WC-1990,Gary Lineker,England,4,3
+1990,WC-1990,Lothar Matthäus,West Germany,4,3
+1990,WC-1990,Míchel,Spain,4,3
+1990,WC-1990,Roger Milla,Cameroon,4,3
+1994,WC-1994,Hristo Stoichkov,Bulgaria,6,1
+1994,WC-1994,Oleg Salenko,Russia,6,1
+1994,WC-1994,Jürgen Klinsmann,Germany,5,3
+1994,WC-1994,Kennet Andersson,Sweden,5,3
+1994,WC-1994,Roberto Baggio,Italy,5,3
+1994,WC-1994,Romário,Brazil,5,3
+1998,WC-1998,Davor Šuker,Croatia,6,1
+1998,WC-1998,Christian Vieri,Italy,5,2
+1998,WC-1998,Gabriel Batistuta,Argentina,5,2
+1998,WC-1998,Luis Hernández,Mexico,4,4
+1998,WC-1998,Marcelo Salas,Chile,4,4
+1998,WC-1998,Ronaldo,Brazil,4,4
+2002,WC-2002,Ronaldo,Brazil,8,1
+2002,WC-2002,Miroslav Klose,Germany,5,2
+2002,WC-2002,Rivaldo,Brazil,5,2
+2002,WC-2002,Christian Vieri,Italy,4,4
+2002,WC-2002,Jon Dahl Tomasson,Denmark,4,4
+2006,WC-2006,Miroslav Klose,Germany,5,1
+2006,WC-2006,David Villa,Spain,3,2
+2006,WC-2006,Fernando Torres,Spain,3,2
+2006,WC-2006,Hernán Crespo,Argentina,3,2
+2006,WC-2006,Lukas Podolski,Germany,3,2
+2006,WC-2006,Maxi Rodríguez,Argentina,3,2
+2006,WC-2006,Ronaldo,Brazil,3,2
+2006,WC-2006,Thierry Henry,France,3,2
+2006,WC-2006,Zinedine Zidane,France,3,2
+2010,WC-2010,David Villa,Spain,5,1
+2010,WC-2010,Diego Forlán,Uruguay,5,1
+2010,WC-2010,Thomas Müller,Germany,5,1
+2010,WC-2010,Wesley Sneijder,Netherlands,5,1
+2010,WC-2010,Gonzalo Higuaín,Argentina,4,5
+2010,WC-2010,Miroslav Klose,Germany,4,5
+2010,WC-2010,Róbert Vittek,Slovakia,4,5
+2014,WC-2014,James Rodríguez,Colombia,6,1
+2014,WC-2014,Thomas Müller,Germany,5,2
+2014,WC-2014,Lionel Messi,Argentina,4,3
+2014,WC-2014,Neymar,Brazil,4,3
+2014,WC-2014,Robin van Persie,Netherlands,4,3
+2018,WC-2018,Harry Kane,England,6,1
+2018,WC-2018,Antoine Griezmann,France,4,2
+2018,WC-2018,Cristiano Ronaldo,Portugal,4,2
+2018,WC-2018,Denis Cheryshev,Russia,4,2
+2018,WC-2018,Kylian Mbappé,France,4,2
+2018,WC-2018,Romelu Lukaku,Belgium,4,2
+2022,WC-2022,Kylian Mbappé,France,8,1
+2022,WC-2022,Lionel Messi,Argentina,7,2
+2022,WC-2022,Julián Álvarez,Argentina,4,3
+2022,WC-2022,Olivier Giroud,France,4,3
+2022,WC-2022,Bukayo Saka,England,3,5
+2022,WC-2022,Cody Gakpo,Netherlands,3,5
+2022,WC-2022,Enner Valencia,Ecuador,3,5
+2022,WC-2022,Gonçalo Ramos,Portugal,3,5
+2022,WC-2022,Marcus Rashford,England,3,5
+2022,WC-2022,Richarlison,Brazil,3,5
+2022,WC-2022,Álvaro Morata,Spain,3,5
+2026,WC-2026,Kylian Mbappé,France,10,1
+2026,WC-2026,Lionel Messi,Argentina,8,2
+2026,WC-2026,Erling Haaland,Norway,7,3
+2026,WC-2026,Jude Bellingham,England,7,3
+2026,WC-2026,Ousmane Dembélé,France,6,5

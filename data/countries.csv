@@ -1,0 +1,88 @@
+country_name,fifa_code,continent,confederation,flag,first_world_cup,appearances,titles,runner_up_finishes
+Cuba,CUB,Caribbean,CONCACAF,🇨🇺,1938,1,0,0
+Dutch East Indies,IDN,South East Asia,AFC,🇮🇩,1938,1,0,0
+Israel,ISR,Middle East,UEFA,🇮🇱,1970,1,0,0
+East Germany,DDR,Europe,UEFA,🇩🇪,1974,1,0,0
+El Salvador,SLV,Central America,CONCACAF,🇸🇻,1970,2,0,0
+Kuwait,KWT,Middle East,AFC,🇰🇼,1982,1,0,0
+Hungary,HUN,Europe,UEFA,🇭🇺,1934,9,0,2
+Northern Ireland,NIR,Europe,UEFA,🇬🇧,1958,3,0,0
+Soviet Union,SUN,"Europe, Asia",UEFA,,1958,7,0,0
+United Arab Emirates,ARE,Middle East,AFC,🇦🇪,1990,1,0,0
+Bolivia,BOL,South America,CONMEBOL,🇧🇴,1930,3,0,0
+Bulgaria,BGR,Europe,UEFA,🇧🇬,1962,7,0,0
+Yugoslavia,YUG,Europe,UEFA,🇷🇸,1930,9,0,0
+Jamaica,JAM,Caribbean,CONCACAF,🇯🇲,1998,1,0,0
+Romania,ROU,Europe,UEFA,🇷🇴,1930,7,0,0
+Republic of Ireland,IRL,Europe,UEFA,,1990,3,0,0
+China,CHN,East Asia,AFC,,2002,1,0,0
+Trinidad and Tobago,TTO,Caribbean,CONCACAF,🇹🇹,2006,1,0,0
+Serbia and Montenegro,SCG,Europe,UEFA,🇷🇸,2006,1,0,0
+Angola,AGO,Africa,CAF,🇦🇴,2006,1,0,0
+Togo,TGO,Africa,CAF,🇹🇬,2006,1,0,0
+Ukraine,UKR,Europe,UEFA,🇺🇦,2006,1,0,0
+Slovenia,SVN,Europe,UEFA,🇸🇮,2002,2,0,0
+Slovakia,SVK,Europe,UEFA,🇸🇰,2010,1,0,0
+North Korea,PRK,East Asia,AFC,🇰🇵,1966,2,0,0
+Chile,CHL,South America,CONMEBOL,🇨🇱,1930,9,0,0
+Greece,GRC,Europe,UEFA,🇬🇷,1994,3,0,0
+Italy,ITA,Europe,UEFA,🇮🇹,1934,18,4,2
+Honduras,HND,Central America,CONCACAF,🇭🇳,1982,3,0,0
+Russia,RUS,"Europe, Asia",UEFA,🇷🇺,1994,4,0,0
+Iceland,ISL,Europe,UEFA,🇮🇸,2018,1,0,0
+Peru,PER,South America,CONMEBOL,🇵🇪,1930,5,0,0
+Nigeria,NGA,Africa,CAF,🇳🇬,1994,6,0,0
+Wales,WAL,Europe,UEFA,🏴,1958,2,0,0
+Denmark,DNK,Europe,UEFA,,1986,6,0,0
+Poland,POL,Europe,UEFA,🇵🇱,1938,9,0,0
+Costa Rica,CRI,Central America,CONCACAF,🇨🇷,1990,6,0,0
+Cameroon,CMR,Africa,CAF,🇨🇲,1982,8,0,0
+Serbia,SRB,Europe,UEFA,🇷🇸,2010,3,0,0
+Canada,CAN,North America,CONCACAF,🇨🇦,1986,3,0,0
+Mexico,MEX,North America,CONCACAF,🇲🇽,1930,18,0,0
+United States,USA,North America,CONCACAF,🇺🇸,1930,12,0,0
+Argentina,ARG,South America,CONMEBOL,🇦🇷,1930,19,3,4
+Brazil,BRA,South America,CONMEBOL,🇧🇷,1930,23,5,2
+Colombia,COL,South America,CONMEBOL,🇨🇴,1962,7,0,0
+Ecuador,ECU,South America,CONMEBOL,🇪🇨,2002,5,0,0
+Paraguay,PRY,South America,CONMEBOL,🇵🇾,1930,9,0,0
+Uruguay,URU,South America,CONMEBOL,🇺🇾,1930,15,2,0
+Australia,AUS,Oceania,AFC,🇦🇺,1974,7,0,0
+Iraq,IRQ,Asia,AFC,🇮🇶,1986,2,0,0
+Iran,IRN,Asia,AFC,🇮🇷,1978,7,0,0
+Japan,JPN,Asia,AFC,🇯🇵,1998,8,0,0
+Jordan,JOR,Asia,AFC,🇯🇴,2026,1,0,0
+South Korea,KOR,Asia,AFC,🇰🇷,1954,12,0,0
+Qatar,QAT,Asia,AFC,🇶🇦,2022,2,0,0
+Saudi Arabia,SAU,Asia,AFC,🇸🇦,1994,7,0,0
+Uzbekistan,UZB,Asia,AFC,🇺🇿,2026,1,0,0
+Algeria,ALG,Africa,CAF,🇩🇿,1982,5,0,0
+Cabo Verde,CPV,Africa,CAF,🇨🇻,2026,1,0,0
+DR Congo,COD,Africa,CAF,🇨🇩,1974,2,0,0
+Côte d'Ivoire,CIV,Africa,CAF,🇨🇮,2006,4,0,0
+Egypt,EGY,Africa,CAF,🇪🇬,1934,4,0,0
+Ghana,GHA,Africa,CAF,🇬🇭,2006,5,0,0
+Morocco,MAR,Africa,CAF,🇲🇦,1970,7,0,0
+Senegal,SEN,Africa,CAF,🇸🇳,2002,4,0,0
+South Africa,RSA,Africa,CAF,🇿🇦,1998,4,0,0
+Tunisia,TUN,Africa,CAF,🇹🇳,1978,7,0,0
+Curaçao,CUW,North America,CONCACAF,🇨🇼,2026,1,0,0
+Haiti,HAI,North America,CONCACAF,🇭🇹,1974,2,0,0
+Panama,PAN,North America,CONCACAF,🇵🇦,2018,2,0,0
+New Zealand,NZL,Oceania,OFC,🇳🇿,1982,3,0,0
+Austria,AUT,Europe,UEFA,🇦🇹,1934,8,0,0
+Belgium,BEL,Europe,UEFA,🇧🇪,1930,15,0,0
+Bosnia and Herzegovina,BIH,Europe,UEFA,🇧🇦,2014,2,0,0
+Croatia,CRO,Europe,UEFA,🇭🇷,1998,7,0,1
+Czechia,CZE,Europe,UEFA,🇨🇿,1934,10,0,2
+England,ENG,Europe,UEFA,🏴,1950,17,1,0
+France,FRA,Europe,UEFA,🇫🇷,1930,17,2,2
+Germany,GER,Europe,UEFA,🇩🇪,1934,21,4,4
+Netherlands,NED,Europe,UEFA,🇳🇱,1934,12,0,3
+Norway,NOR,Europe,UEFA,🇳🇴,1938,4,0,0
+Portugal,POR,Europe,UEFA,🇵🇹,1966,9,0,0
+Scotland,SCO,Europe,UEFA,🏴,1954,9,0,0
+Spain,ESP,Europe,UEFA,🇪🇸,1934,17,2,0
+Sweden,SWE,Europe,UEFA,🇸🇪,1934,13,0,1
+Switzerland,SUI,Europe,UEFA,🇨🇭,1934,13,0,0
+Türkiye,TUR,Europe,UEFA,🇹🇷,1954,3,0,0
